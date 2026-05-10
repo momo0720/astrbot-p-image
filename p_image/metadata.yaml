@@ -1,0 +1,5 @@
+name: p_image
+display_name: P 画图
+desc: Generate images with P Image shop image API via chat commands
+version: 1.0.0
+author: anonymous
